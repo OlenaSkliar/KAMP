@@ -1,0 +1,205 @@
+/*
+This file describes styles that are 991px width or smaller
+ */
+@media all and (max-width: 991px){
+
+    h1{
+        font-size: 6rem
+    }
+   
+    .text-after-title {
+        font-size: 1.6rem
+    }
+    .grid-2, .grid-3{
+        grid-template-columns: 1fr;
+        gap: var(--size-2)
+    }
+  
+    .training-details__item:last-child{
+        margin-top: var(--size-1)
+    }
+    .counter-items, .benefits__items, .program-includes__items,
+    .training-roadmap__items, footer .content
+    {
+        flex-direction: column
+    }
+    .program-includes__item{
+        flex: 1
+    }
+    .counter-item{
+        padding-left: 0
+    }
+    .counter-item:not(:last-child){
+        border-right: none;
+        border-bottom: 1px solid var(--gray);
+        padding-bottom: var(--size-1)
+    }
+    .counter-item:not(:first-child){
+        padding-top: var(--size-1)
+    }
+    .benefits__item{
+        width: 100%
+    }
+  
+    .counter-item__number, .counter-item__number + span{
+        font-size: 4rem
+    }
+    .counter-item__number + span{
+        padding-left: 3px
+    }
+    .counter-item:not(:last-child){
+        border-right: none
+    }
+    .benefits__item .icon img {
+        width: 18px
+    }
+    .benefits__item .icon{
+        width: 60px;
+        height: 60px
+    }
+    .benefits__item{
+        gap: 4px
+    }
+    .benefits__items{
+        gap: var(--size-2);
+        align-items: center
+    }
+    .benefits__item.arrow{
+        height: 8px;
+        width: 8px;
+        transform: rotate(90deg);
+        padding: 0;
+        margin: var(--size-2) 0
+    }
+    .benefits__item:first-child p, .training-details__item:first-child >p, .banner-1 h2{
+        font-size: 2.4rem
+    }
+    .testimonials__item .img-container {
+        height: 320px
+    }
+    .training-roadmap__items{
+        margin-top: calc(var(--size-2) + 6px)
+    }
+    .training-roadmap__item:not(:last-child){
+        padding-bottom: var(--size-2)
+    }
+    .training-roadmap__item:not(:first-child){
+        border-top: none;
+        border-left: 2px solid var(--primary-color);
+        padding-top: 0;
+        padding-left: var(--size-2)
+    }
+    .training-roadmap__item:not(:first-child):before{
+        top: -6px;
+        left: -6px
+    }
+    .training-roadmap__item span:first-child{
+        position: absolute;
+        top: -12px
+    }
+    .training-roadmap__item h3{
+        margin-top: 20px
+    }
+    .banner .content .decor-2{
+        width: 180px
+    }
+    
+    .banner-2 h2{
+        font-size: 2.2rem
+    }
+    .banner-2 .content{
+        /* align-items: flex-start; */
+        gap: var(--size-2)
+    }
+    .banner-2 h2{
+        text-align: center
+    }
+    .banner-2 .content h2 + p{
+        font-size: 1.6rem;
+        font-weight: 400
+    }
+    .banner-2 .btn{
+        line-height: 1.2
+    }
+    .banner .content .decor-2{
+        position: static
+    }
+    .banner-1 .content .decor-2{
+        position: static;
+        display: block;
+        width: 120px;
+        margin: -16px 0 0 auto
+    }
+    .banner-2 .content
+    {
+        flex-direction: column
+    }
+    .banner-1 h2{
+        padding: 0
+    }
+    /* .banner-2 .content >div{
+        align-items: flex-start
+    } */
+    .banner-2 .decor-3{
+        bottom: -38px
+    }
+   
+    .areas-of-practical-training__items{
+        gap: var(--size-1)
+    }
+    .areas-of-practical-training__item:nth-child(7) h3{
+        max-width: none
+    }
+    
+    .stages-of-learning__item{
+        padding-left: 8px
+    }
+   
+    .stages-of-learning__item:before, .stages-of-learning__item:last-child:after{
+        width: 16px;
+        height: 16px;
+        top: -8px
+    }
+    .stages-of-learning__item:last-child:before{
+        left: -8px
+    }
+    .result .icon img {
+        width: 50px
+    }
+    .title-2 {
+        font-size: 2.4rem
+    }
+    .areas-of-practical-training__item__wrap{
+        padding: var(--size-1);
+        gap: var(--size-1);
+        padding-top: 0
+    }
+    .areas-of-practical-training__item:nth-child(n+7) .areas-of-practical-training__item__wrap{
+        margin-bottom: var(--size-1)
+    }
+    .areas-of-practical-training__item .number {
+        padding-right: var(--size-1)
+    }
+    .areas-of-practical-training__item:nth-child(3n+1) .areas-of-practical-training__item__wrap::after, .areas-of-practical-training__item:nth-child(3n+2) .areas-of-practical-training__item__wrap::after{
+        display: none
+    }
+    .areas-of-practical-training__item .icon{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 42px;
+        height: 42px
+    }
+    .areas-of-practical-training__item .icon img{
+        height: 28px
+    }
+   
+
+    footer .content{
+        align-items: flex-start;
+        gap: var(--size-2)
+    }
+  
+   
+}
+
